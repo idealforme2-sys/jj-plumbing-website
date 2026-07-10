@@ -1,0 +1,13 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.playwright-mcp/
+process-*.png
+logo-testimonial-after-fix.png
+.env*
+!.env.example
+
+.vercel
